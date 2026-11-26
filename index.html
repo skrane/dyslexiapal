@@ -57,10 +57,11 @@
   /* header */
   header{position:sticky;top:0;z-index:60;background:rgba(255,255,255,0.9);
     backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+  header .wrap{max-width:1300px;}
   .nav{display:flex;align-items:center;justify-content:space-between;height:88px;gap:16px;}
   .brand{flex-shrink:0;}
   .brand img{height:48px;width:auto;max-width:none;}
-  .nav-mid{display:flex;gap:23px;font-size:15px;font-weight:500;color:var(--ink);white-space:nowrap;}
+  .nav-mid{display:flex;gap:18px;font-size:15px;font-weight:500;color:var(--ink);white-space:nowrap;}
   .nav-mid a:hover{color:var(--teal);}
   .nav-right{display:flex;align-items:center;gap:14px;}
   .hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:10px;cursor:pointer;border-radius:10px;}
@@ -178,6 +179,28 @@
   .card-sky{background:#DCEBF1;}
   .card-sky2{background:#E6EFF3;}
 
+  /* advisory board */
+  #advisory{background:var(--tint-teal);}
+  .adv-grid{display:grid;grid-template-columns:1fr;gap:30px;max-width:1000px;margin:0 auto;}
+  @media(min-width:860px){.adv-grid{grid-template-columns:1fr 1fr;}}
+  .advisor{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 28px;
+    box-shadow:var(--shadow);display:flex;flex-direction:column;gap:16px;}
+  .adv-top{display:flex;align-items:center;gap:18px;}
+  .adv-top img{width:84px;height:84px;flex-shrink:0;border-radius:50%;object-fit:cover;background:#fff;
+    border:4px solid #fff;box-shadow:0 8px 18px -8px rgba(9,114,118,0.35);}
+  .adv-top h3{font-size:20px;color:var(--teal);font-weight:800;line-height:1.25;}
+  .adv-top .role{color:var(--ink);font-weight:700;font-size:14.5px;line-height:1.35;}
+  .advisor .bio{font-size:15px;line-height:1.65;}
+  .adv-label{font-size:12.5px;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;}
+  .advisor ul{padding-left:18px;font-size:14px;line-height:1.6;display:flex;flex-direction:column;gap:4px;}
+  .adv-role{font-size:14px;line-height:1.6;background:var(--tint-teal);border-radius:12px;padding:12px 14px;color:var(--ink);}
+  .adv-role strong{color:var(--teal-dark);}
+  .adv-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;}
+  .adv-tags span{font-size:12.5px;font-weight:600;border-radius:999px;padding:5px 12px;}
+  .tag-coral{background:var(--tint-coral);color:#B23A2C;}
+  .tag-teal{background:var(--tint-teal);color:var(--teal-dark);}
+  .tag-amber{background:var(--tint-amber);color:#8A4B00;}
+
   /* OUR APPROACH */
   .approach-grid{display:grid;gap:22px;grid-template-columns:1fr;}
   @media(min-width:640px){.approach-grid{grid-template-columns:1fr 1fr;}}
@@ -238,7 +261,7 @@
   .foot-bottom{border-top:1px solid rgba(255,255,255,0.1);margin-top:34px;padding-top:22px;
     font-size:13px;color:#7A8494;display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;}
 
-  @media(max-width:1200px){
+  @media(max-width:1279px){
     .nav-mid,.nav-right{display:none;}
     .hamburger{display:flex;}
   }
@@ -256,6 +279,7 @@
       <a href="#features">Features</a>
       <a href="#approach">Our Approach</a>
       <a href="#team">Team</a>
+      <a href="#advisory">Advisory Board</a>
       <a href="#faqs">FAQs</a>
       <a href="#contact">Contact us</a>
     </nav>
@@ -270,6 +294,7 @@
     <a href="#features">Features</a>
     <a href="#approach">Our Approach</a>
     <a href="#team">Team</a>
+      <a href="#advisory">Advisory Board</a>
     <a href="#faqs">FAQs</a>
     <a href="#contact">Contact us</a>
     <a href="#waitlist" class="btn btn-coral" style="margin-top:14px;">Join the Waitlist</a>
@@ -492,6 +517,85 @@
   </div>
 </section>
 
+<!-- ADVISORY BOARD -->
+<section class="block" id="advisory">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="kicker">Advisory Board</span>
+      <h2>Guided by leading dyslexia experts</h2>
+    </div>
+    <div class="adv-grid">
+      <article class="advisor">
+        <div class="adv-top">
+          <img src="assets/advisor-mather.jpg" alt="Nancy Mather, Ph.D.">
+          <div>
+            <h3>Nancy Mather, Ph.D.</h3>
+            <div class="role">Professor Emerita of Special Education, University of Arizona</div>
+          </div>
+        </div>
+        <p class="bio">Dr. Nancy Mather is one of the most respected voices in dyslexia assessment. She began her career as a learning disabilities teacher and diagnostician, and was the final doctoral student of Dr. Samuel Kirk, known as the father of learning disabilities. Today she co-authors the tests school psychologists nationwide rely on to identify dyslexia, and trains educators across the U.S. and abroad.</p>
+        <div>
+          <p class="adv-label">Credentials</p>
+          <ul>
+            <li>Ph.D., Special Education, University of Arizona (minors in reading and school psychology)</li>
+            <li>Co-author, Woodcock-Johnson III, IV and V assessment batteries</li>
+            <li>Co-author, Tests of Dyslexia (TOD)</li>
+            <li>The LDA Award (2026), highest honor of the Learning Disabilities Association of America</li>
+          </ul>
+        </div>
+        <div>
+          <p class="adv-label">Selected books</p>
+          <ul>
+            <li><em>Essentials of Dyslexia Assessment and Intervention</em>, 2nd ed. (2024)</li>
+            <li><em>Essentials of the Tests of Dyslexia</em> (2026)</li>
+            <li><em>Learning Disabilities and Challenging Behaviors</em>, 3rd ed.</li>
+          </ul>
+        </div>
+        <p class="adv-role"><strong>At DyslexiaPal:</strong> guides how we screen for dyslexia and measure progress, keeping our tools aligned with professional evaluation standards.</p>
+        <div class="adv-tags">
+          <span class="tag-coral">2026 LDA Award</span>
+          <span class="tag-teal">Co-author, WJ V &amp; TOD</span>
+          <span class="tag-amber">Ph.D., University of Arizona</span>
+        </div>
+      </article>
+      <article class="advisor">
+        <div class="adv-top">
+          <img src="assets/advisor-rosenberg.jpg" alt="Dee Rosenberg">
+          <div>
+            <h3>Dee Rosenberg</h3>
+            <div class="role">Co-Founder and Former Head of School, Laurel School of Princeton</div>
+          </div>
+        </div>
+        <p class="bio">Dee Rosenberg has spent more than 45 years helping students with dyslexia learn to read. She began as a special education teacher and Learning Disabilities Teacher Consultant, diagnosing learning disabilities and helping school districts strengthen their literacy curriculum. She went on to direct the Education Center at the Newgrange School, co-found the Laurel School of Princeton, and train teachers nationally and internationally in the science of reading. Today she tutors students of all ages.</p>
+        <div>
+          <p class="adv-label">Credentials</p>
+          <ul>
+            <li>Master's in Learning Disabilities; degrees in regular and special education</li>
+            <li>Learning Disabilities Teacher Consultant (LDTC)</li>
+            <li>Former certified trainer: Wilson Reading System, Fundations and LETRS</li>
+            <li>Co-author, New Jersey State Dyslexia Handbook</li>
+          </ul>
+        </div>
+        <div>
+          <p class="adv-label">Leadership</p>
+          <ul>
+            <li>Co-Founder and Head of School (10+ years), Laurel School of Princeton</li>
+            <li>Director of Literacy Solutions, Wilson Language Training</li>
+            <li>President (two terms), International Dyslexia Association, New Jersey Branch</li>
+            <li>Director, Education Center, Newgrange School</li>
+          </ul>
+        </div>
+        <p class="adv-role"><strong>At DyslexiaPal:</strong> guides our reading instruction and early intervention, drawing on decades in the classroom, school leadership and teacher training.</p>
+        <div class="adv-tags">
+          <span class="tag-coral">45+ Years in Literacy</span>
+          <span class="tag-teal">Co-Founder, Laurel School</span>
+          <span class="tag-amber">Co-author, NJ Dyslexia Handbook</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section class="block cream" id="faqs">
   <div class="wrap">
@@ -573,6 +677,7 @@
         <a href="#features">Features</a>
         <a href="#approach">Our Approach</a>
         <a href="#team">Team</a>
+      <a href="#advisory">Advisory Board</a>
         <a href="#faqs">FAQs</a>
         <a href="#contact">Contact us</a>
         <a href="#waitlist">Join the Waitlist</a>
