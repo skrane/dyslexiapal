@@ -298,7 +298,7 @@
       <a href="/#contact">Contact us</a>
     </nav>
     <div class="nav-right">
-      <a href="#join" class="btn btn-coral">Join the Community</a>
+      <a href="/#waitlist" class="btn btn-coral">Join the Waitlist</a>
     </div>
     <label for="nav-toggle" class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></label>
   </div>
@@ -310,7 +310,7 @@
     <a href="/community/">Community</a>
     <a href="/#faqs">FAQs</a>
     <a href="/#contact">Contact us</a>
-    <a href="#join" class="btn btn-coral" style="margin-top:14px;">Join the Community</a>
+    <a href="/#waitlist" class="btn btn-coral" style="margin-top:14px;">Join the Waitlist</a>
   </div>
 </header>
 
@@ -346,13 +346,7 @@
   <div class="wrap">
     <span class="soon-pill">Coming Soon</span>
     <h2>The DyslexiaPal Community is on its way</h2>
-    <p>We're building it now. Join the list to be among the first families invited in, and to help shape what it becomes.</p>
-    <form class="waitlist" id="wl-form">
-      <input type="email" id="wl-email" name="email" placeholder="Enter your email" required aria-label="Email address">
-      <button type="submit" class="btn btn-coral">Notify Me</button>
-    </form>
-    <div id="wl-thanks">Thank you! We'll let you know as soon as the community opens. 🎉</div>
-    <small>We'll only email you about DyslexiaPal. No spam, ever.</small>
+    <p>We're building a place for families to connect, share and grow together. Check back soon.</p>
   </div>
 </section>
 
@@ -381,17 +375,6 @@
 <script>
   document.querySelectorAll('.nav-mobile a').forEach(function(a){
     a.addEventListener('click',function(){document.getElementById('nav-toggle').checked=false;});
-  });
-  // Sends sign-ups by email via FormSubmit, same as the main page
-  var form=document.getElementById('wl-form');
-  form.addEventListener('submit',function(e){
-    e.preventDefault();
-    var data=new FormData(form);
-    data.append('_subject','Community Waitlist - DyslexiaPal');
-    data.append('_captcha','false');
-    fetch('https://formsubmit.co/ajax/jmd227@gmail.com',{method:'POST',headers:{'Accept':'application/json'},body:data}).catch(function(){});
-    form.style.display='none';
-    document.getElementById('wl-thanks').style.display='block';
   });
 </script>
 </body>
